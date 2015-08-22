@@ -1,6 +1,6 @@
 # [Rubocop](https://github.com/bbatsov/rubocop)
 
-Nos ayuda a seguir la guía de estilo de Ruby. Tiene un plug-in para Sublime y para Atom.
+Nos ayuda a seguir [la guía de estilo de Ruby](https://github.com/bbatsov/ruby-style-guide). Tiene un plug-in para Sublime y para Atom.
 
 # Optimizar código
 
