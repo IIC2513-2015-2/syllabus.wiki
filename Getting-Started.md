@@ -12,7 +12,7 @@ gem install rails
 
 # Base de datos
 
-Cabe mencionar que depende de tu sistema operativo la forma en la que tendrás que instalar Postgresql. Para OSX se recomienda la aplicación [Postgres.app](http://postgresapp.com/)
+Cabe mencionar que depende de tu sistema operativo la forma en la que tendrás que instalar Postgresql. Para OSX se recomienda la aplicación [Postgres.app](http://postgresapp.com/) o, mejor aún, utilizar [HomeBrew](http://brew.sh/)
 
 También necesitamos la gema de Postgresql
 ```shell
