@@ -24,12 +24,14 @@
 * [RSpec](https://github.com/rspec/rspec-rails)
 * [Faker](https://github.com/stympy/faker)
 * [Factory Girl](https://github.com/thoughtbot/factory_girl)
+* [font-awesome-rails](https://github.com/bokmann/font-awesome-rails)
 
 # Prohibidas
 * [devise](https://github.com/plataformatec/devise)
 * [bootstrap](https://github.com/seyhunak/twitter-bootstrap-rails) ni sub-derivados ni similares
 * [doorkeeper](https://github.com/doorkeeper-gem/doorkeeper)
 * [CanCan](https://github.com/ryanb/cancan)
+* [Polymer-Rails](https://github.com/alchapone/polymer-rails)
 
 ---
 Siempre puedes preguntar en el foro si una gema que quieres usar no aparece aquí.
